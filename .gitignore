@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.local
+server/data/*.tmp
+server/uploads/*
+!server/uploads/.gitkeep
+*.log
+.DS_Store
+Thumbs.db
+android/.gradle/
+android/app/build/
+android/build/
+ios/App/Pods/
+ios/App/build/

@@ -1,0 +1,12 @@
+{
+  "appId": "ma.ittihadsouss.taekwondo",
+  "appName": "ITIHAD SOUSS APP",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
